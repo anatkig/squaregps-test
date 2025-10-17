@@ -45,7 +45,7 @@ This project is configured for automatic deployment to GitHub Pages:
 
 1. Push to main branch triggers automatic deployment
 2. Manual deployment: `npm run deploy`
-3. Live site: https://v-anatoliik.github.io/squaregps-test
+3. Live site: https://anatkig.github.io/squaregps-test
 
 ## Project Structure
 
