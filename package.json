@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://v-anatoliik.github.io/squaregps-test",
+  "homepage": "https://anatkig.github.io/squaregps-test",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
